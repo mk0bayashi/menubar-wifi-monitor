@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>WiFiMonitor</string>
+    <key>CFBundleDisplayName</key>
+    <string>WiFi Monitor</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.wifimonitor</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleExecutable</key>
+    <string>WiFiMonitor</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>接続中のWiFiのSSID表示に位置情報の許可が必要です。</string>
+    <key>NSLocationUsageDescription</key>
+    <string>接続中のWiFiのSSID表示に位置情報の許可が必要です。</string>
+</dict>
+</plist>
